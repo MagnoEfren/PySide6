@@ -126,13 +126,4 @@ Para usar otra carpeta (por ejemplo, una unidad de red), defina la variable de e
 (PostgreSQL, una API, etc.), reemplace la implementación de `database/db.py` manteniendo los métodos
 `query`, `query_one`, `scalar`, `execute` y `transaction`; las vistas no necesitan cambios.
 
-## Pruebas
-
-```bat
-python tests\test_services.py
-python tests\test_ui.py
-python tests\test_dialogs.py
-python tests\smoke.py
-```
-
-Crean datos de prueba en una carpeta temporal; no tocan su base de datos real.
+ 
